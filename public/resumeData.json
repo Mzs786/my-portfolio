@@ -82,18 +82,17 @@
   "portfolio": {
     "projects": [
       {
-        "title": "Rule Engine API System",
-        "category": "Backend Engineering (Python, Flask, REST APIs, Postman)",
+        "title": "Personal Expense Tracker",
+        "category": "Web Application (JavaScript, HTML5, CSS3)",
         "image": "Expense.jpg",
-        "url": "https://github.com/Mzs786/flask-rule-engine",
-        "description": "Built a Flask REST API that evaluates dynamic business rules with separate modules for parsing, validation, and execution. Added input validation for invalid/conflicting rules, tested endpoints with Postman, and documented setup in the GitHub README.",
+        "url": "https://personal-expense-tracker-sooty.vercel.app/",
+        "description": "Built a personal expense tracker to set budgets, log expenses, and view real-time spending summaries showing total budget, remaining balance, and spent amount.",
         "bullets": [
-          "Built a Flask REST API that evaluates dynamic business rules sent by API clients.",
-          "Split the engine into separate modules for rule parsing, validation, and execution.",
-          "Added input validation that catches invalid or conflicting rules and returns clear error responses.",
-          "Tested the endpoints with Postman and documented setup steps in the GitHub README."
+          "Built a personal expense tracker for setting budgets, logging expenses, and viewing spending summaries.",
+          "Displays total budget, remaining balance, and spent amount with real-time progress tracking.",
+          "Deployed live on Vercel with a clean, responsive interface."
         ],
-        "tech": ["Python", "Flask", "REST APIs", "Postman"]
+        "tech": ["JavaScript", "HTML5", "CSS3"]
       },
       {
         "title": "AI-Based Food Ordering with Diet Recommendation",
